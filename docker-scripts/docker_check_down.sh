@@ -46,7 +46,7 @@ ERRORS=0
 
 echo "=================================================="
 echo "          DOCKER CONTAINER RECOVERY"
-echo " Data: $(date '+%d/%m/%Y %H:%M:%S')"
+echo "          Data: $(date '+%d/%m/%Y %H:%M:%S')"
 echo "=================================================="
 echo
 
